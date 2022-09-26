@@ -54,5 +54,12 @@
 
 ***
 
+## Additional Project Artifacts
 
+### Product Personas
+[Persona 1]()
+<br/>
+[Persona 2]()
+<br/>
+[Persona 3]()
 
