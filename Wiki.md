@@ -10,7 +10,7 @@
 
 ***
 
-### Languages and Tools
+## Languages and Tools
 
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" title="AWS" alt="AWS" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original-wordmark.svg" title="AngularJS" alt="AngularJS" width="120" height="120"/>&nbsp;
@@ -42,7 +42,7 @@
 ***
 
 
-## CS691, Fall 2022 Deliverables
+## CS691 - Fall 2022 Deliverables
 
 ***
 
