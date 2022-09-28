@@ -71,9 +71,9 @@ The frontend of EasyWay will be implemented using Angular JS. Users should thus 
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Persona 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Persona%201%20.pdf)
 <br/>
-[Persona 2]()
+[Persona 2](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Persona%202%20.pdf)
 <br/>
-[Persona 3]()
+[Persona 3](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Persona%203.pdf)
 
