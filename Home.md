@@ -62,9 +62,16 @@ The frontend of EasyWay will be implemented using Angular JS. Users should thus 
 
 ## CS691 - Fall 2022 Deliverables
 
+### Presentations (Sprint Reviews)
+1. [Watch Deliverable 1 Presentation Video](https://youtu.be/WXAEH9KPheY) | <a id="raw-url" href="">Click here to download mp4 File</a>
+<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 1 Presentation Slides as PowerPoint</a>
+
 ***
 
 ### Sprint Burndown Charts and Completed Tasks
+
+1. [Sprint 1 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
 
 ***
 
