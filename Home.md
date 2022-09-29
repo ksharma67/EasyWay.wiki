@@ -70,6 +70,12 @@ The frontend of EasyWay will be implemented using Angular JS. Users should thus 
 
 ***
 
+### Team Agreement
+
+[Team Agreement Document](https://docs.google.com/document/d/1Bn80t5s_z9w9voJVEqgOcH9VrIVa0X-bdQ75LQec3vw/edit?usp=sharing)
+
+***
+
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
