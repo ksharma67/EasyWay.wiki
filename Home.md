@@ -91,3 +91,15 @@ The frontend of EasyWay will be implemented using Angular JS. Users should thus 
 <br/>
 [Persona 3](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Persona%203.pdf)
 
+### User Stories
+[View User Stories Board as PDF]()
+<br/>
+[View Story Pointing Board as PDF]()
+<br/>
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+### Acceptance Criteria
+[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+
+### Application Test Cases
+[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
