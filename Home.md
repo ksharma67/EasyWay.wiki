@@ -27,7 +27,7 @@ The “EasyWay" web application aims to aggregate utility services such as beaut
 
 ## Project Design
 
-The frontend of EasyWay will be implemented using Angular JS. Users should thus be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with Express JS as its web framework. And the database system which we are going to be used will be MongoDB.
+The front end of EasyWay will be implemented using React JS. Users should thus be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with Express JS as its web framework. And the database system which we are going to be used will be MongoDB.
 
 ***
 
