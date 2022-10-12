@@ -51,7 +51,6 @@ The front end of EasyWay will be implemented using React JS. Users should thus b
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/slack/slack-original-wordmark.svg" title="Slack" alt="Slack" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/xcode/xcode-original.svg" title="XCode" alt="XCode" width="120" height="120"/>&nbsp;
           
 ***
 
@@ -65,9 +64,9 @@ The front end of EasyWay will be implemented using React JS. Users should thus b
 
 ***
 
-### Team Agreement
+### Team Working Agreement
 
-[Team Agreement Document](https://docs.google.com/document/d/1Bn80t5s_z9w9voJVEqgOcH9VrIVa0X-bdQ75LQec3vw/edit?usp=sharing)
+[Team Working Agreement Document](https://docs.google.com/document/d/1Bn80t5s_z9w9voJVEqgOcH9VrIVa0X-bdQ75LQec3vw/edit?usp=sharing)
 
 ***
 
