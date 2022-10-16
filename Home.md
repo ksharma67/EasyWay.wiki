@@ -27,7 +27,7 @@ The “EasyWay" web application aims to aggregate utility services such as beaut
 
 ## Project Design
 
-The front end of EasyWay will be implemented using React JS. Users should thus be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with Express JS as its web framework. And the database system which we are going to be used will be MongoDB.
+The front end of EasyWay will be implemented using React JS. Users should be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with Express JS as its web framework. And the database system which we are going to be used will be MongoDB.
 
 ***
 
@@ -63,6 +63,10 @@ The front end of EasyWay will be implemented using React JS. Users should thus b
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
+2. [Watch Deliverable 2 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
+<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+
 ***
 
 ### Team Working Agreement
@@ -74,6 +78,7 @@ The front end of EasyWay will be implemented using React JS. Users should thus b
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
+2. [Sprint 2 Burndown and Completed Tasks]()
 
 ***
 
