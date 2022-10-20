@@ -69,6 +69,14 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 
 ***
 
+### MVP and Demos
+
+[MVP]()
+
+1. [Demo 1]()
+
+***
+
 ### Team Working Agreement
 
 [Team Working Agreement Document](https://docs.google.com/document/d/1Bn80t5s_z9w9voJVEqgOcH9VrIVa0X-bdQ75LQec3vw/edit?usp=sharing)
