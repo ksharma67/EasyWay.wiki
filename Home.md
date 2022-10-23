@@ -80,7 +80,7 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 
 ### Team Working Agreement
 
-[Team Working Agreement Document](https://docs.google.com/document/d/1Bn80t5s_z9w9voJVEqgOcH9VrIVa0X-bdQ75LQec3vw/edit?usp=sharing)
+[Team Working Agreement Pdf](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Excel Workbook</a>
 
 ***
 
