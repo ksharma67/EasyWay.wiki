@@ -67,11 +67,11 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 ***
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.mp4">Click here to download mp4 File</a>
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-2. [Watch Deliverable 2 Presentation Video](https://youtu.be/UsJnhyuQTfI) | <a id="raw-url" href="">Click here to download mp4 File</a>
+2. [Watch Deliverable 2 Presentation Video](https://youtu.be/UsJnhyuQTfI) 
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
