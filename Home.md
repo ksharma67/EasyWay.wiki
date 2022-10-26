@@ -62,7 +62,7 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 
 [MVP on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) | [MVP as FIG](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
 
-1. [Demo 1]()
+1. [Demo 1](https://youtu.be/1CqjNFEanZk)
 
 ***
 
@@ -71,7 +71,7 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-2. [Watch Deliverable 2 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+2. [Watch Deliverable 2 Presentation Video](https://youtu.be/xArwdaN1njU) | <a id="raw-url" href="">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
