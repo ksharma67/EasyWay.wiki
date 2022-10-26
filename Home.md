@@ -60,7 +60,7 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 
 ### MVP and Demos
 
-[MVP]()
+[MVP on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) | [MVP as FIG](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
 
 1. [Demo 1]()
 
@@ -72,8 +72,8 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 2. [Watch Deliverable 2 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a>
-<br />2a. [View Deliverable 2 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Deliverable 2 Presentation Slides as PowerPoint</a>
+<br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 
 ***
 
@@ -87,28 +87,25 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
-2. [Sprint 2 Burndown and Completed Tasks]()
+2. [Sprint 2 Burndown and Completed Tasks]((https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.png)
 
 ***
 
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Persona%201%20.pdf)
+[Persona 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Persona%201.pdf)
 <br/>
-[Persona 2](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Persona%202%20.pdf)
+[Persona 2](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Persona%202.pdf)
 <br/>
-[Persona 3](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Persona%203.pdf)
+[Persona 3](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Persona%203.pdf)
 
 ### User Stories
-[View User Stories Board as PDF]()
-<br/>
-[View Story Pointing Board as PDF]()
-<br/>
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+[View User Stories Spreadsheet as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/User%20Stories%20-%20EasyWay.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
-[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF]() | <a id="raw-url" href="">Download Test Cases as Excel Workbook</a>
+[View Test Cases PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/User%20Stories%20-%20EasyWay.xlsx">Download Test Cases as Excel Workbook</a>
