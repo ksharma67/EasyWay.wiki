@@ -87,7 +87,7 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
-2. [Sprint 2 Burndown and Completed Tasks]((https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.png)
+2. [Sprint 2 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.png)
 
 ***
 
