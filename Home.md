@@ -77,6 +77,12 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 
 ***
 
+### Architecture Diagram
+
+[Architectural Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Architectural%20Design.png) | [Conceptual Architecture Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png)| [Control Flow Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Control%20Flow%20Diagram.png) | [Data Flow Diagram Level 0](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%200.png) | [Data Flow Diagram Level 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%201.png) | [Diagram Representing Modular Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png) | [Sequence Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Sequence%20Diagram.png) | [Diagram Representing Modular Design](https://www.youtube.com/watch?v=BiJcau0LiG0&t) | [Entity Relationship Diagram (ERD)](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/ER.png)
+
+
+***
 
 ### Team Working Agreement
 
