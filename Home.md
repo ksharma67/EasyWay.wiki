@@ -60,7 +60,7 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 
 ### MVP and Demos
 
-[MVP on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) | [MVP as FIG](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
+[MVP on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) | [Download MVP as FIG](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
 
 1. [Demo 1](https://youtu.be/1CqjNFEanZk)
 
