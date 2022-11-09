@@ -27,6 +27,7 @@ The “EasyWay" web application aims to aggregate utility services such as beaut
 
 ## Project Design
 
+
 The front end of EasyWay will be implemented using React JS. Users should be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with Express JS as its web framework. And the database system which we are going to be used will be MongoDB.
 
 ***
@@ -53,6 +54,13 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original-wordmark.svg" title="Tensorflow" alt="Tensorflow" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original-wordmark.svg" title="VSCode" alt="VSCode" width="120" height="120"/>&nbsp;
           
+***
+
+## EasyWay Final Application Artifacts
+
+### Technical Paper
+[View Final Technical Paper as PDF]() | <a id="raw-url" href="">Download Final Technical Paper as Word Document</a>
+
 ***
 
 
