@@ -58,7 +58,6 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 
 ## EasyWay Technical Paper
 
-### Technical Paper
 [View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
 
 ***
