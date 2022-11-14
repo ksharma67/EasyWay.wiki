@@ -56,10 +56,10 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
           
 ***
 
-## EasyWay Final Application Artifacts
+## EasyWay Technical Paper
 
 ### Technical Paper
-[View Final Technical Paper as PDF]() | <a id="raw-url" href="">Download Final Technical Paper as Word Document</a>
+[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
 
 ***
 
@@ -89,7 +89,7 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 
 ### Architecture Diagram
 
-[Architectural Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Architectural%20Design.png) | [Conceptual Architecture Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png)| [Control Flow Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Control%20Flow%20Diagram.png) | [Data Flow Diagram Level 0](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%200.png) | [Data Flow Diagram Level 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%201.png) | [Diagram Representing Modular Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png) | [Sequence Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Sequence%20Diagram.png) | [Diagram Representing Modular Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png
+[Architectural Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Architectural%20Design.png) | [Conceptual Architecture Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png)| [Control Flow Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Control%20Flow%20Diagram.png) | [Data Flow Diagram Level 0](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%200.png) | [Data Flow Diagram Level 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%201.png) | [Diagram Representing Modular Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png) | [Sequence Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Sequence%20Diagram.png) | [Admin Sequence Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Admin%20Sequence%20Diagram.png) | [User Sequence Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/User%20Sequence%20Diagram.png) | [Diagram Representing Modular Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png
 ) | [Entity Relationship Diagram (ERD)](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/ER.png)
 
 
