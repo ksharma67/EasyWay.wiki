@@ -115,11 +115,12 @@ The front end of EasyWay will be implemented using React JS. Users should be abl
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Persona%201.pdf)
+[Persona 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Persona%201.jpg)
 <br/>
-[Persona 2](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Persona%202.pdf)
+[Persona 2](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Persona%202.jpeg)
 <br/>
-[Persona 3](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Persona%203.pdf)
+[Persona 3](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Persona%203.jpg)
+
 
 ### User Stories
 
