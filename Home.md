@@ -60,7 +60,7 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 
 ## EasyWay Technical Paper
 
-[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
 ***
 
