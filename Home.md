@@ -38,7 +38,7 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/atom/atom-original-wordmark.svg" title="Atom" alt="Atom" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angularjs/angularjs-original-wordmark.svg" title="Angular" alt="Angular" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cucumber/cucumber-plain-wordmark.svg" title="Cucumber" alt="Cucumber" width="120" height="120"/>&nbsp;
-<img src="https://github.com/cypress-io/cypress/raw/develop/assets/cypress-logo-dark.png" title="Cypress" alt="Cypress" width="220" height="120"/>&nbsp;
+<img src="https://miro.medium.com/max/449/1*xgpVdDtCINFHGNgrEtI8iQ.png" title="Cypress" alt="Cypress" width="150" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/electron/electron-original-wordmark.svg" title="Electron" alt="Electron" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/filezilla/filezilla-plain-wordmark.svg" title="FileZilla" alt="FileZilla" width="120" height="120"/>&nbsp;
