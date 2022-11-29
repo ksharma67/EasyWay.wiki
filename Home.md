@@ -82,7 +82,8 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 3. [Watch Deliverable 3 Presentation Video]() 
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />3c. [Demo](https://youtu.be/BIs-0xpnIzY)
+<br />3c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
+<br />3d. [Demo](https://youtu.be/BIs-0xpnIzY)
 
 
 
