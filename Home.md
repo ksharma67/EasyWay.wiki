@@ -82,7 +82,7 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 3. [Watch Deliverable 3 Presentation Video]() 
 <br />3a. [View Deliverable 3 Presentation Slides as PDF]()
 <br />3b. <a id="raw-url" href="">Download Deliverable 3 Presentation Slides as PowerPoint</a>
-<br />3c. [Demo]()
+<br />3c. [Demo](https://youtu.be/BIs-0xpnIzY)
 
 
 
