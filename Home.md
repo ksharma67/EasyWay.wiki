@@ -111,7 +111,7 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
 2. [Sprint 2 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.png)
-3. [Sprint 3 Burndown and Completed Tasks]()
+3. [Sprint 3 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Sprint3Burndown.png)
 
 ***
 
