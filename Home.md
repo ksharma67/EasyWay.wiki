@@ -103,7 +103,7 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 
 ### Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as DOC</a>
+[Team Working Agreement as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
 
