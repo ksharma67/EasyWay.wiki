@@ -85,6 +85,10 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 <br />3c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 <br />3d. [Demo](https://youtu.be/BIs-0xpnIzY)
 
+4. [Watch Deliverable 4 Presentation Video]() 
+<br />4a. [View Deliverable 4 Presentation Slides as PDF]()
+<br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br />4c. [MVP Demo]()
 
 
 ***
@@ -112,6 +116,7 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 1. [Sprint 1 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
 2. [Sprint 2 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.png)
 3. [Sprint 3 Burndown and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Sprint3Burndown.png)
+4. [Sprint 4 Burndown and Completed Tasks]()
 
 ***
 
