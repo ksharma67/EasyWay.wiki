@@ -131,7 +131,11 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1 - Victor Carlos](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Persona%20-%20Victor%20Carlos.pdf) | [Persona 2 - Angela Mathew](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Angela%20Mathew.pdf) | [Persona 3 - Prathna De](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Prathna%20De.pdf)
+[Persona 1 - Victor Carlos](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Persona%20-%20Victor%20Carlos.pdf)
+<br/>
+[Persona 2 - Angela Mathew](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Angela%20Mathew.pdf)
+<br/> 
+[Persona 3 - Prathna De](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Prathna%20De.pdf)
 
 
 ### User Stories
