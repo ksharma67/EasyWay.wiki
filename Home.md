@@ -58,7 +58,23 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
           
 ***
 
-## EasyWay Technical Paper
+## EasyWay Final Application Artifacts
+
+### Final MVP Demo
+
+[Watch EasyWay MVP Demo]()
+
+### Application Manuals
+
+#### Installation Manual
+
+[View Installation Manual](https://github.com/ksharma67/EasyWay/blob/main/README.md)
+
+#### API Documentation
+
+[View API Documentation](https://github.com/ksharma67/EasyWay/blob/main/API%20Documentation.md)
+
+#### EasyWay Technical Paper
 
 [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
