@@ -71,7 +71,7 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 [View Installation Manual](https://github.com/ksharma67/EasyWay/blob/main/README.md) | [View Installation Manual as Pdf](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Installation%20Manual.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Installation%20Manual.docx">Download Installation Manual as Word Document</a>
 #### API Documentation
 
-[View API Documentation](https://github.com/ksharma67/EasyWay/blob/main/API%20Documentation.md)
+[View API Documentation](https://github.com/ksharma67/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as Pdf](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
 #### EasyWay Technical Paper
 
