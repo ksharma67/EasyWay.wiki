@@ -62,13 +62,14 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 
 ### Final MVP Demo
 
-[Watch EasyWay MVP Demo]()
+[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
 
 ### Application Manuals
 
 #### Installation Manual
 
 [View Installation Manual](https://github.com/ksharma67/EasyWay/blob/main/README.md) | [View Installation Manual as Pdf](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Installation%20Manual.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Installation%20Manual.docx">Download Installation Manual as Word Document</a>
+
 #### API Documentation
 
 [View API Documentation](https://github.com/ksharma67/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as Pdf](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.docx">Download API Documentation as Word Document</a>
@@ -103,7 +104,8 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 4. [Watch Deliverable 4 Presentation Video]() 
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br />4c. [MVP Demo]()
+<br />4c. [MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
+<br />4c. [Cypress Test Demo](https://www.youtube.com/watch?v=XKF_22ylDw8)
 
 
 ### Sprint Burndown Charts
