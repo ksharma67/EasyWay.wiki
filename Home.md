@@ -62,7 +62,7 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 
 ### Final MVP Demo
 
-[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
+[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | [Watch Cypress Test On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
 
 ### Application Manuals
 
@@ -92,20 +92,20 @@ The front end of EasyWay will be implemented using Angular JS. Users should be a
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) 
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Demo](https://youtu.be/1CqjNFEanZk)
+<br />2c. [Watch Demo](https://youtu.be/1CqjNFEanZk)
 <br />2d. [MVP Prototype on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) (**TIP** - Use the ▶ on the right top to run the prototype app.) | [Download MVP Prototype as FIG](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
 
 3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=0U8MYPNQ-bw) 
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
-<br />3d. [Demo](https://youtu.be/BIs-0xpnIzY)
+<br />3d. [Watch Demo](https://youtu.be/BIs-0xpnIzY)
 
 4. [Watch Deliverable 4 Presentation Video]() 
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br />4c. [MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
-<br />4c. [Cypress Test Demo](https://www.youtube.com/watch?v=XKF_22ylDw8)
+<br />4c. [Watch MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
+<br />4c. [Watch Cypress Test On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
 
 
 ### Sprint Burndown Charts
