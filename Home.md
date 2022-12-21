@@ -63,7 +63,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ### Final MVP Demo
 
-[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | [Watch Cypress Test On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
+[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
 
 ### Application Manuals
 
@@ -106,7 +106,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />4a. [View Deliverable 4 Presentation Slides as PDF]()
 <br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br />4c. [Watch MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
-<br />4c. [Watch Cypress Test On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
+<br />4c. [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
 
 
 ### Sprint Burndown Charts and Completed Tasks
