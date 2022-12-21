@@ -29,7 +29,7 @@ The “EasyWay" web application aims to aggregate utility services such as beaut
 
 ![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/MVP.png)
 
-The front end of EasyWay will be implemented using Angular JS. Users should be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with GOLang as its web framework. And the database system which we are going to be used will be MySQL.
+The front end of EasyWay is implemented using Angular JS. Users should thus be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with GOLang as its server. And the database system we used is MySQL.
 
 ***
 
