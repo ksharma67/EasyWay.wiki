@@ -109,12 +109,12 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />4c. [Watch Cypress Test On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
 
 
-### Sprint Burndown Charts
+### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 1 Burndown Chart](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
-2. [Sprint 2 Burndown Chart](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.png)
-3. [Sprint 3 Burndown Chart](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Sprint3Burndown.png)
-4. [Sprint 4 Burndown Chart]()
+1. [Sprint 1 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Burndown.pdf)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Burndown.png)
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Sprint3Burndown.png)
+4. [Sprint 4 Burndown Chart and Completed Tasks]()
 
 ### Team Working Agreement
 
