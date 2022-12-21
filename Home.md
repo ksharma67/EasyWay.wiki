@@ -103,8 +103,8 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />3d. [Watch Demo](https://youtu.be/BIs-0xpnIzY)
 
 4. [Watch Deliverable 4 Presentation Video]() 
-<br />4a. [View Deliverable 4 Presentation Slides as PDF]()
-<br />4b. <a id="raw-url" href="">Download Deliverable 4 Presentation Slides as PowerPoint</a>
+<br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pdf)
+<br />4b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
 <br />4c. [Watch MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
 <br />4c. [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
 
