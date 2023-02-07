@@ -90,7 +90,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 5 Burndown Chart and Completed Tasks]()
+1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
 
 ### Team Working Agreement
 
