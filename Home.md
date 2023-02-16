@@ -201,4 +201,4 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 [View Acceptance Criteria as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases
-[View Test Cases PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download Test Cases as Excel Workbook</a>
+[View Test Cases as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download Test Cases as Excel Workbook</a>
