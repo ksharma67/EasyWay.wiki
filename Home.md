@@ -92,7 +92,9 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ## CS692 - Spring 2023 Deliverables
 
-### Sprint 5
+### Presentations (Sprint Reviews)
+
+#### Sprint 5
 
 1. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) 
 <br />1a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
@@ -120,13 +122,13 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 
 ### Presentations (Sprint Reviews)
 
-### Sprint 1
+#### Sprint 1
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-### Sprint 2
+#### Sprint 2
 
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) 
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
@@ -134,7 +136,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />2c. [MVP Prototype on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) (**TIP** - Use the ▶ on the right top to run the prototype app.) | [Download MVP Prototype as FIG](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
 <br />2d. [Watch Demo 1](https://youtu.be/1CqjNFEanZk)
 
-### Sprint 3
+#### Sprint 3
 
 3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=0U8MYPNQ-bw) 
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pdf)
@@ -142,7 +144,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />3c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 <br />3d. [Watch Demo 2](https://youtu.be/BIs-0xpnIzY)
 
-### Sprint 4
+#### Sprint 4
 
 4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=rt1XZrB_5zY) 
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pdf)
