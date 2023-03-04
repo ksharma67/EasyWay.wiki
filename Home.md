@@ -107,7 +107,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 6. [Watch Deliverable 6 Presentation Video]() 
 <br />6a. [View Deliverable 6 Presentation Slides as PDF]()
 <br />6b. <a id="raw-url" href="">Download Deliverable 6 Presentation Slides as PowerPoint</a>
-<br />6c. [Watch Demo 4]()
+<br />6c. [Watch Demo 4](https://youtu.be/EA9MM0_EQH4)
 
 ### Sprint Burndown Charts and Completed Tasks
 
