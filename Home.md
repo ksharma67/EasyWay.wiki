@@ -112,12 +112,12 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 ### Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
-2. [Sprint 6 Burndown Chart and Completed Tasks]()
+2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
 
 ### Retrospectives
 
 1. [Sprint 5 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
-2. [Sprint 6 Retrospective]()
+2. [Sprint 6 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Retrospective.pdf)
 
 ### Team Working Agreement
 
