@@ -95,7 +95,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 ### Presentations (Sprint Reviews)
 
 #### Sprint 5
-###### Jan 24, 2023 - Feb 07, 2023
+>Jan 24, 2023 - Feb 07, 2023
 
 5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) 
 <br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
@@ -104,7 +104,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />5d. [Watch Demo 3](https://youtu.be/9WADoxUMzdE)
 
 #### Sprint 6
-###### Feb 08, 2023 - March 07, 2023
+>Feb 08, 2023 - March 07, 2023
 
 6. [Watch Deliverable 6 Presentation Video]() 
 <br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pdf)
@@ -134,14 +134,14 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 ### Presentations (Sprint Reviews)
 
 #### Sprint 1
-###### Sept 07, 2022 - Sept 27, 2022
+>Sept 07, 2022 - Sept 27, 2022
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 #### Sprint 2
-###### Sept 28, 2022 - Oct 25, 2022
+>Sept 28, 2022 - Oct 25, 2022
 
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) 
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
@@ -150,7 +150,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />2d. [Watch Demo 1](https://youtu.be/1CqjNFEanZk)
 
 #### Sprint 3
-###### Oct 26, 2022 - Nov 15, 2022
+>Oct 26, 2022 - Nov 15, 2022
 
 3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=0U8MYPNQ-bw) 
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pdf)
@@ -159,7 +159,7 @@ The front end of EasyWay is implemented using Angular JS. Users should thus be a
 <br />3d. [Watch Demo 2](https://youtu.be/BIs-0xpnIzY)
 
 #### Sprint 4
-###### Nov 16, 2022 - Dec 14, 2022
+>Nov 16, 2022 - Dec 14, 2022
 
 4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=rt1XZrB_5zY) 
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pdf)
