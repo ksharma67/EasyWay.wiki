@@ -82,8 +82,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 ![Deployment Status](https://api.netlify.com/api/v1/badges/57f211b7-3340-4374-a825-55fa2f4b2a82/deploy-status) - [Deployed Front-End](https://easywayapp.netlify.app/)
 
 <picture>
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram%20-%20Dark.png" width="750" height="500">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png" width="750" height="500">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram%20-%20Dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png">
 <img alt="Deployment" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png">
 </picture>
 
