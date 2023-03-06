@@ -119,7 +119,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Final MVP Demo
 
-[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
+[Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8) 
 
 ### Application Manuals
 
@@ -144,19 +144,19 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 #### Sprint 5
 >Jan 24, 2023 - Feb 07, 2023
 
-5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) 
+5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.mp4">Click here to download mp4 File</a>
 <br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
 <br />5b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
 <br />5c. [View Project Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
-<br />5d. [Watch Demo 3](https://youtu.be/9WADoxUMzdE)
+<br />5d. [Watch Demo 3](https://youtu.be/9WADoxUMzdE) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Demo%203.mp4">Click here to download mp4 File</a>
 
 #### Sprint 6
 >Feb 08, 2023 - March 07, 2023
 
-6. [Watch Deliverable 6 Presentation Video]() 
+6. [Watch Deliverable 6 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
 <br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pdf)
 <br />6b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
-<br />6c. [Watch Demo 4](https://youtu.be/EA9MM0_EQH4)
+<br />6c. [Watch Demo 4](https://youtu.be/EA9MM0_EQH4) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Demo%204.mp4">Click here to download mp4 File</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
@@ -183,36 +183,36 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 #### Sprint 1
 >Sept 07, 2022 - Sept 27, 2022
 
-1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) 
+1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.mp4">Click here to download mp4 File</a> 
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
 #### Sprint 2
 >Sept 28, 2022 - Oct 25, 2022
 
-2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) 
+2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.mp4">Click here to download mp4 File</a>  
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pptx">Download Deliverable 2 Presentation Slides as PowerPoint</a>
 <br />2c. [MVP Prototype on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) (**TIP** - Use the ▶ on the right top to run the prototype app.) | [Download MVP Prototype as FIG](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
-<br />2d. [Watch Demo 1](https://youtu.be/1CqjNFEanZk)
+<br />2d. [Watch Demo 1](https://youtu.be/1CqjNFEanZk) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Demo%201.mp4">Click here to download mp4 File</a>  
 
 #### Sprint 3
 >Oct 26, 2022 - Nov 15, 2022
 
-3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=0U8MYPNQ-bw) 
+3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=0U8MYPNQ-bw) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.mp4">Click here to download mp4 File</a>  
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pdf)
 <br />3b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pptx">Download Deliverable 3 Presentation Slides as PowerPoint</a>
 <br />3c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
-<br />3d. [Watch Demo 2](https://youtu.be/BIs-0xpnIzY)
+<br />3d. [Watch Demo 2](https://youtu.be/BIs-0xpnIzY) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Demo%202.mp4">Click here to download mp4 File</a>  
 
 #### Sprint 4
 >Nov 16, 2022 - Dec 14, 2022
 
-4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=rt1XZrB_5zY) 
+4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=rt1XZrB_5zY) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.mp4">Click here to download mp4 File</a> 
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pdf)
 <br />4b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pptx">Download Deliverable 4 Presentation Slides as PowerPoint</a>
-<br />4c. [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8)
-<br />4d. [Watch MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM)
+<br />4c. [Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Integration%20Testing%20On%20MVP.mp4">Click here to download mp4 File</a>
+<br />4d. [Watch MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/MVP%20-%20Demo.mp4">Click here to download mp4 File</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
