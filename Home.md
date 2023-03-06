@@ -48,7 +48,7 @@ The EasyWay web application is built using a client-server architecture, with th
 
 ### Front-end Design
 
-![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/MVP.png)
+![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/App%20Screenshot.jpg)
 
 The front-end of the EasyWay web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
 
