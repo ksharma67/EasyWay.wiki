@@ -52,7 +52,7 @@ The EasyWay web application is built using a client-server architecture, with th
 
 The front-end of the EasyWay web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
 
-Node.js Automated Testing - ![Node.js Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/node.js.yml/badge.svg)
+![Node.js Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/node.js.yml/badge.svg)
 
 * **User Interface:** The user interface is designed to be intuitive and user-friendly, with clear and concise layouts and color schemes.
 * **Navigation:** The navigation system is designed to provide easy access to all the features of the application, with clearly labeled menus and icons.
@@ -63,7 +63,7 @@ Interactive Elements: The interactive elements, such as buttons and links, are d
 
 The back-end of the EasyWay web application is designed using Node JS, a popular framework for building scalable and performant applications. The back-end design includes the following components:
 
-Go Automated Testing - ![Go Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml/badge.svg)
+![Go Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml/badge.svg)
 
 * **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
 * **Database Access:** The back-end interacts with the MySQL database system to store and retrieve data.
@@ -73,7 +73,9 @@ Go Automated Testing - ![Go Automated Testing](https://github.com/ksharma67/Easy
 
 The EasyWay web application is deployed on a cloud platform named Amazon Web Services (AWS). The front-end and back-end components can be deployed separately to ensure scalability and reliability.
 
-Deployment Status - ![Deployment Status](https://api.netlify.com/api/v1/badges/57f211b7-3340-4374-a825-55fa2f4b2a82/deploy-status)
+![Deployment Status](https://api.netlify.com/api/v1/badges/57f211b7-3340-4374-a825-55fa2f4b2a82/deploy-status)
+
+<img align="centre" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png" title="Deployment" alt="Deployment" width="750" height="500"/>&nbsp;
 
 ***
 
