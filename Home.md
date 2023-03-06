@@ -40,7 +40,17 @@ Overall, the 'EasyWay' web application is a testament to our commitment to innov
 
 ![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/MVP.png)
 
-The front end of EasyWay is implemented using Angular JS. Users should thus be able to view and interact with EasyWay within all supported browsers. The backend of EasyWay is implemented using Node JS, with GOLang as its server. And the database system we used is MySQL.
+The 'EasyWay' web application is built using cutting-edge technologies that enable us to deliver a seamless and efficient user experience. Our front-end is implemented using AngularJS, a powerful and flexible framework that allows users to view and interact with EasyWay on all supported browsers.
+
+The back-end of our platform is built using NodeJS, a versatile and efficient server-side platform that offers excellent scalability and performance. We also use GOLang as our server, which helps us to handle a high volume of user requests and ensures that our platform remains responsive and reliable.
+
+To ensure that our platform is secure and reliable, we use MySQL as our database system. MySQL is a robust and widely-used database system that offers excellent performance and reliability, ensuring that our platform can handle large volumes of data and provide seamless service delivery to our users.
+
+Our technology stack represents the latest and most effective tools and platforms available in the market, enabling us to build a platform that delivers unparalleled levels of efficiency, security, and scalability. By leveraging the power of AngularJS, NodeJS, GOLang, and MySQL, we have created a platform that is not only user-friendly and reliable but also future-proofed and ready to scale to meet the evolving needs of our users.
+
+Our team of experienced developers has worked tirelessly to implement these technologies and ensure that our platform is robust, efficient, and user-friendly. We are proud of our achievement in creating a platform that represents the best of what modern technology has to offer and look forward to continuing to innovate and improve our services to meet the needs of our users.
+
+Overall, the technology stack used in the 'EasyWay' web application is a testament to our commitment to innovation, efficiency, and user satisfaction. We are excited to share our platform with the world and look forward to continuing to build and improve our services to meet the evolving needs of our users."
 
 ***
 
