@@ -66,8 +66,8 @@ The back-end of the EasyWay web application is designed using Node JS, a popular
 ![Go Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml/badge.svg) - [Back-end Smoke Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml)
 
 <picture>
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server%20-%20Dark.png" width="1200" height="200">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png" width="1200" height="200">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server%20-%20Dark.png" width="1200" height="210">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png" width="1200" height="210">
 <img alt="GOlang" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
 </picture>
 
