@@ -75,7 +75,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ![Deployment Status](https://api.netlify.com/api/v1/badges/57f211b7-3340-4374-a825-55fa2f4b2a82/deploy-status)
 
-<img align="centre" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png" title="Deployment" alt="Deployment" width="750" height="500"/>&nbsp;
+<img align="centre" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png" title="Deployment Overview" alt="Deployment Overview" width="750" height="500"/>&nbsp;
 
 ***
 
