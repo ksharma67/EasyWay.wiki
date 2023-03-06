@@ -163,7 +163,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 6. [Watch Deliverable 6 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
 <br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pdf)
 <br />6b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
-<br />6c. [Watch Demo 4](https://youtu.be/EA9MM0_EQH4) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Demo%204.mp4">Click here to download mp4 File</a>
+<br />6c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
+<br />6d. [Watch Demo 4](https://youtu.be/EA9MM0_EQH4) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Demo%204.mp4">Click here to download mp4 File</a>
 
 ### Sprint Burndown Charts and Completed Tasks
 
