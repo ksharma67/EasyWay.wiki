@@ -176,7 +176,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 1. [Sprint 5 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
 2. [Sprint 6 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Retrospective.pdf)
 
-### Team Working Agreement
+### Team Working Agreement 🤝
 
 [Team Working Agreement as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
@@ -237,7 +237,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 1. [Sprint 3 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Sprint3Retrospective.pdf)
 1. [Sprint 4 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Sprint4Retrospective.pdf)
 
-### Team Working Agreement
+### Team Working Agreement 🤝
 
 [Team Working Agreement as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
