@@ -65,6 +65,12 @@ The back-end of the EasyWay web application is designed using Node JS, a popular
 
 ![Go Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml/badge.svg) - [Back-end Smoke Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml)
 
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server%20-%20Dark.png" width="1200" height="200">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png" width="1200" height="200">
+<img alt="GOlang" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
+</picture>
+
 * **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
 * **Database Access:** The back-end interacts with the MySQL database system to store and retrieve data.
 * **Server:** The server component of the back-end is implemented in GOLang, a high-performance programming language designed for building scalable and efficient applications.
