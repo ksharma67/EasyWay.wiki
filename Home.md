@@ -23,7 +23,7 @@ Convenient appointment booking: The application facilitates easy calendar and ti
 
 ***
 
-## Team Members :man_teacher: :man_juggling: :construction_worker_woman: :man_mechanic:
+## Team Members 
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
