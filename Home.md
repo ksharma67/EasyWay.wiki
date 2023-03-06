@@ -128,17 +128,17 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 [Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/MVP%20-%20Demo.mp4">Click here to download mp4 File</a>
 <br>[Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Integration%20Testing%20On%20MVP.mp4">Click here to download mp4 File</a> 
 
-### Application Manuals
+### Application Manuals 📚
 
-#### Deployment Manual
+#### Deployment Manual 📔
 
 [View Deployment Manual](https://github.com/ksharma67/EasyWay/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
 
-#### API Documentation
+#### API Documentation 📝
 
 [View API Documentation](https://github.com/ksharma67/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
-#### EasyWay Technical Paper
+#### EasyWay Technical Paper 📋
 
 [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 
@@ -149,7 +149,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 ### Presentations (Sprint Reviews)
 
 #### Sprint 5 🏃🏻
->Jan 24, 2023 - Feb 07, 2023 
+>Jan 24, 2023 - Feb 07, 2023 ⌛
 
 5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.mp4">Click here to download mp4 File</a>
 <br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
@@ -244,7 +244,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ***
 
-### Architecture Diagram
+### Diagrams 🎯
 
 [Architectural Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Architectural%20Design.png) | [Conceptual Architecture Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png)| [Control Flow Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Control%20Flow%20Diagram.png) | [Data Flow Diagram Level 0](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%200.png) | [Data Flow Diagram Level 1](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Data%20Flow%20Diagram%20Level%201.png) | [Diagram Representing Modular Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png) | [Sequence Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Sequence%20Diagram.png) | [Admin Sequence Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Admin%20Sequence%20Diagram.png) | [User Sequence Diagram](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/User%20Sequence%20Diagram.png) | [Diagram Representing Modular Design](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Diagram%20Representing%20Modular%20Design.png
 ) | [Entity Relationship Diagram (ERD)](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Database%20ER%20diagram.png) | [Use Case Diagram ](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Use%20Case%20Diagram.png) | [Object Detection - Network Architecture](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Network%20Architecture.png) | [Object Detection - Working of Architecture](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Working%20of%20Architecture.png)
@@ -255,7 +255,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ## Additional Project Artifacts
 
-### Product Personas
+### Product Personas 🎭
 [Persona 1 - Victor Carlos](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Persona%20-%20Victor%20Carlos.pdf)
 <br/>
 [Persona 2 - Angela Mathew](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Angela%20Mathew.pdf)
