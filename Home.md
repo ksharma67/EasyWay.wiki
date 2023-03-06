@@ -4,18 +4,19 @@
 
 ## Project Description
 
-
-The 'EasyWay' web application is a revolutionary platform that aims to simplify the process of booking and managing utility services such as beauty, electrical maintenance, home cleaning, pest control, and more. Our goal is to create a one-stop shop that caters to all the utility needs of the end user, with a primary focus on facilitating easy calendar and time slot booking to ensure that users can book services according to their time and availability.
-
-Through the 'EasyWay' web application, end-users can select their preferred service, book an appointment at a convenient time, pay the resultant charge, and provide feedback. Our platform promises easy booking and cancellation without any extra charges, ensuring that users can manage their booked services in one place easily.
-
-Our team has worked tirelessly to create a platform that delivers seamless and efficient service delivery. We have leveraged our expertise in software development, user experience design, and service management to create a platform that caters to the diverse needs of the modern user.
-
-With the 'EasyWay' web application, we aim to revolutionize the way utility services are managed and delivered, making it easier than ever for users to book and manage their services. Our platform promises to deliver the highest levels of convenience, efficiency, and satisfaction, ensuring that our users can focus on what matters most in their lives.
-
-Overall, the 'EasyWay' web application is a testament to our commitment to innovation, excellence, and customer satisfaction. We are excited to share our platform with the world and look forward to continuing to evolve and improve our services to meet the evolving needs of our users.
+The "EasyWay" web application is a comprehensive platform designed to aggregate various utility services, including beauty, electrical maintenance, home cleaning, pest control, and more. The primary objective of the application is to provide a convenient and hassle-free experience to the end-user, enabling them to book services, pay for them, and give feedback, all in one place.
 
 [View Project Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
+
+## Key Features
+
+The key features of the EasyWay web application include:
+
+* Easy service selection: The end-user can select their preferred service from a list of available options.
+Convenient appointment booking: The application facilitates easy calendar and time slot booking, allowing the user to schedule services at a convenient time.
+* Seamless payment process: The end-user can pay for their services securely and conveniently.
+* Feedback mechanism: The application enables the end-user to give feedback on the services they have availed, thus ensuring quality control.
+* One-stop-shop: The application serves as a one-stop-shop, catering to all the utility needs of the end-user.
 
 ***
 
