@@ -52,7 +52,7 @@ The EasyWay web application is built using a client-server architecture, with th
 
 The front-end of the EasyWay web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
 
-![Node.js Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/node.js.yml/badge.svg) - [Front-end Build Verification Testing](https://github.com/ksharma67/EasyWay/actions/workflows/node.js.yml)
+![Node.js Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/node.js.yml/badge.svg) - [Front-end Smoke Testing](https://github.com/ksharma67/EasyWay/actions/workflows/node.js.yml)
 
 * **User Interface:** The user interface is designed to be intuitive and user-friendly, with clear and concise layouts and color schemes.
 * **Navigation:** The navigation system is designed to provide easy access to all the features of the application, with clearly labeled menus and icons.
@@ -63,7 +63,7 @@ Interactive Elements: The interactive elements, such as buttons and links, are d
 
 The back-end of the EasyWay web application is designed using Node JS, a popular framework for building scalable and performant applications. The back-end design includes the following components:
 
-![Go Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml/badge.svg) - [Back-end Build Verification Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml)
+![Go Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml/badge.svg) - [Back-end Smoke Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml)
 
 <picture>
  <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server%20-%20Dark.png">
