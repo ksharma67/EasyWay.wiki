@@ -23,7 +23,7 @@ Convenient appointment booking: The application facilitates easy calendar and ti
 
 ***
 
-## Team Members 👩‍🏫👷‍♀️👩‍🔧🤹‍♀️
+## Team Members :man_teacher: :man_juggling: :construction_worker_woman: :man_mechanic:
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -148,8 +148,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Presentations (Sprint Reviews)
 
-#### Sprint 5 🏃
->Jan 24, 2023 - Feb 07, 2023
+#### Sprint 5 :runner:
+>Jan 24, 2023 - Feb 07, 2023 :hourglass:
 
 5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.mp4">Click here to download mp4 File</a>
 <br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
@@ -157,8 +157,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 <br />5c. [View Project Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
 <br />5d. [Watch Demo 3](https://youtu.be/9WADoxUMzdE) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Demo%203.mp4">Click here to download mp4 File</a>
 
-#### Sprint 6 🏃
->Feb 08, 2023 - March 07, 2023
+#### Sprint 6 :runner:
+>Feb 08, 2023 - March 07, 2023 :hourglass:
 
 6. [Watch Deliverable 6 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
 <br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pdf)
@@ -166,12 +166,12 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 <br />6c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 <br />6d. [Watch Demo 4](https://youtu.be/EA9MM0_EQH4) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Demo%204.mp4">Click here to download mp4 File</a>
 
-### Sprint Burndown Charts and Completed Tasks 📉
+### Sprint Burndown Charts and Completed Tasks :chart_with_downward_trend:
 
 1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
 2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
 
-### Retrospectives 👩‍⚕️ 
+### Retrospectives :woman_health_worker: :man_health_worker: 
 
 1. [Sprint 5 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
 2. [Sprint 6 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Retrospective.pdf)
@@ -188,15 +188,15 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Presentations (Sprint Reviews)
 
-#### Sprint 1 🏃
->Sept 07, 2022 - Sept 27, 2022
+#### Sprint 1 :runner:
+>Sept 07, 2022 - Sept 27, 2022 :hourglass:
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.mp4">Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-#### Sprint 2 🏃
->Sept 28, 2022 - Oct 25, 2022
+#### Sprint 2 :runner:
+>Sept 28, 2022 - Oct 25, 2022 :hourglass:
 
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.mp4">Click here to download mp4 File</a>
 <br />2a. [View Deliverable 2 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.pdf)
@@ -204,8 +204,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 <br />2c. [MVP Prototype on Figma](https://www.figma.com/file/NPD89TtXypwZ7Ec4f15EuQ/EasyWay?node-id=0%3A1) (**TIP** - Use the ▶ on the right top to run the prototype app.) | [Download MVP Prototype as FIG](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/EasyWay.fig)
 <br />2d. [Watch Demo 1](https://youtu.be/1CqjNFEanZk) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Demo%201.mp4">Click here to download mp4 File</a>  
 
-#### Sprint 3 🏃
->Oct 26, 2022 - Nov 15, 2022
+#### Sprint 3 :runner:
+>Oct 26, 2022 - Nov 15, 2022 :hourglass:
 
 3. [Watch Deliverable 3 Presentation Video](https://www.youtube.com/watch?v=0U8MYPNQ-bw) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.mp4">Click here to download mp4 File</a>
 <br />3a. [View Deliverable 3 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Deliverable%203.pdf)
@@ -213,8 +213,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 <br />3c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
 <br />3d. [Watch Demo 2](https://youtu.be/BIs-0xpnIzY) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Demo%202.mp4">Click here to download mp4 File</a>  
 
-#### Sprint 4 🏃
->Nov 16, 2022 - Dec 14, 2022
+#### Sprint 4 :runner:
+>Nov 16, 2022 - Dec 14, 2022 :hourglass:
 
 4. [Watch Deliverable 4 Presentation Video](https://www.youtube.com/watch?v=rt1XZrB_5zY) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.mp4">Click here to download mp4 File</a> 
 <br />4a. [View Deliverable 4 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Deliverable%204.pdf)
@@ -223,14 +223,14 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 <br />4d. [Watch MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/MVP%20-%20Demo.mp4">Click here to download mp4 File</a>
 
 
-### Sprint Burndown Charts and Completed Tasks 📉
+### Sprint Burndown Charts and Completed Tasks :chart_with_downward_trend:
 
 1. [Sprint 1 Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%201.png)
 2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%202.png)
 3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%203.png)
 4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%204.png)
 
-### Retrospectives 👩‍⚕️
+### Retrospectives :woman_health_worker: :man_health_worker: 
 
 1. [Sprint 1 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Retrospective.pdf)
 1. [Sprint 2 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Retrospective.pdf)
@@ -263,12 +263,12 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 [Persona 3 - Prathna De](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Prathna%20De.pdf)
 
 
-### User Stories 📇
+### User Stories :card_index:
 
 [View User Stories Spreadsheet as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a>
 
-### Acceptance Criteria 📜
+### Acceptance Criteria :scroll:
 [View Acceptance Criteria as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
-### Application Test Cases 🔧
+### Application Test Cases :wrench:
 [View Test Cases as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download Test Cases as Excel Workbook</a>
