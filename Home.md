@@ -68,6 +68,8 @@ The back-end of the EasyWay web application is designed using Node JS, a popular
 ### Deployment
 
 The EasyWay web application is deployed on a cloud platform named Amazon Web Services (AWS). The front-end and back-end components can be deployed separately to ensure scalability and reliability.
+![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png)
+
 
 ***
 
