@@ -32,9 +32,9 @@ Convenient appointment booking: The application facilitates easy calendar and ti
     <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/vidishavijaysawant.jpg" width="250"><br />Vidisha Vijay Sawant (<a href="mailto:vs10015n@pace.edu">vs10015n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/feminamaheshbhaibaldha.jpg" width="300"><br />Femina Maheshbhai Baldha(<a href="mailto:fb59536n@pace.edu">fb59536n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/ShubhamPravinSawant.jpeg" width="250"><br />Shubham Pravin Sawant (<a href="mailto:ss97349n@pace.edu">ss97349n@pace.edu</a>)</td>
-<td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/ravikumardabbada.jpg" width="250" class="center"><br />Ravi Kumar Dabbada (<a href="mailto:rd83159n@pace.edu">rd83159n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/feminamaheshbhaibaldha.jpg" width="350"><br />Femina Maheshbhai Baldha(<a href="mailto:fb59536n@pace.edu">fb59536n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/ShubhamPravinSawant.jpeg" width="270"><br />Shubham Pravin Sawant (<a href="mailto:ss97349n@pace.edu">ss97349n@pace.edu</a>)</td>
+<td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/ravikumardabbada.jpg" width="230" class="center"><br />Ravi Kumar Dabbada (<a href="mailto:rd83159n@pace.edu">rd83159n@pace.edu</a>)</td>
   </tr>
 </table>
 
