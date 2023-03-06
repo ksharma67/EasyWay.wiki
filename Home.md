@@ -160,7 +160,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 #### Sprint 6 
 >Feb 08, 2023 - March 07, 2023 
 
-6. [Watch Deliverable 6 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+6. [Watch Deliverable 6 Presentation Video](https://youtu.be/2h7qNSMhknw) | <a id="raw-url" href="">Click here to download mp4 File</a> 
 <br />6a. [View Deliverable 6 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pdf)
 <br />6b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Deliverable%206.pptx">Download Deliverable 6 Presentation Slides as PowerPoint</a>
 <br />6c. [View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
