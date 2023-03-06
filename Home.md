@@ -188,14 +188,14 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Presentations (Sprint Reviews)
 
-#### Sprint 1 :runner:
+#### Sprint 1 🏃🏻
 >Sept 07, 2022 - Sept 27, 2022 ⌛
 
 1. [Watch Deliverable 1 Presentation Video](https://www.youtube.com/watch?v=BiJcau0LiG0&t) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.mp4">Click here to download mp4 File</a>
 <br />1a. [View Deliverable 1 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Deliverable%201.pptx">Download Deliverable 1 Presentation Slides as PowerPoint</a>
 
-#### Sprint 2 :runner:
+#### Sprint 2 🏃🏻
 >Sept 28, 2022 - Oct 25, 2022 ⌛
 
 2. [Watch Deliverable 2 Presentation Video](https://www.youtube.com/watch?v=UsJnhyuQTfI) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Deliverable%202.mp4">Click here to download mp4 File</a>
@@ -263,12 +263,12 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 [Persona 3 - Prathna De](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Prathna%20De.pdf)
 
 
-### User Stories :card_index:
+### User Stories 📇
 
 [View User Stories Spreadsheet as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a>
 
-### Acceptance Criteria :scroll:
+### Acceptance Criteria 📜
 [View Acceptance Criteria as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
-### Application Test Cases :wrench:
+### Application Test Cases 🛠️
 [View Test Cases as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download Test Cases as Excel Workbook</a>
