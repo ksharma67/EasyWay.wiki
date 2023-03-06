@@ -4,11 +4,14 @@
 
 ## Project Description
 
-The "EasyWay" web application is a comprehensive platform designed to aggregate various utility services, including beauty, electrical maintenance, home cleaning, pest control, and more. The primary objective of the application is to provide a convenient and hassle-free experience to the end-user, enabling them to book services, pay for them, and give feedback, all in one place.
-
 [View Project Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
 
-## Key Features
+### Project Overview
+
+The "EasyWay" web application is a comprehensive platform designed to aggregate various utility services, including beauty, electrical maintenance, home cleaning, pest control, and more. The primary objective of the application is to provide a convenient and hassle-free experience to the end-user, enabling them to book services, pay for them, and give feedback, all in one place.
+
+
+### Key Features
 
 The key features of the EasyWay web application include:
 
@@ -39,19 +42,32 @@ Convenient appointment booking: The application facilitates easy calendar and ti
 
 ## Project Design
 
+### Architecture Overview
+
+The EasyWay web application is built using a client-server architecture, with the front-end implemented in Angular JS, the backend in Node JS, and the server in GOLang. The database system used is MySQL.
+
+### Front-end Design
+
 ![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/MVP.png)
 
-The 'EasyWay' web application is built using cutting-edge technologies that enable us to deliver a seamless and efficient user experience. Our front-end is implemented using AngularJS, a powerful and flexible framework that allows users to view and interact with EasyWay on all supported browsers.
+The front-end of the EasyWay web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
 
-The back-end of our platform is built using NodeJS, a versatile and efficient server-side platform that offers excellent scalability and performance. We also use GOLang as our server, which helps us to handle a high volume of user requests and ensures that our platform remains responsive and reliable.
+* User Interface: The user interface is designed to be intuitive and user-friendly, with clear and concise layouts and color schemes.
+* Navigation: The navigation system is designed to provide easy access to all the features of the application, with clearly labeled menus and icons.
+* Forms and Input Fields: The forms and input fields are designed to be easy to use, with clear instructions and error messages.
+Interactive Elements: The interactive elements, such as buttons and links, are designed to provide a responsive and smooth user experience.
 
-To ensure that our platform is secure and reliable, we use MySQL as our database system. MySQL is a robust and widely-used database system that offers excellent performance and reliability, ensuring that our platform can handle large volumes of data and provide seamless service delivery to our users.
+### Back-end Design
 
-Our technology stack represents the latest and most effective tools and platforms available in the market, enabling us to build a platform that delivers unparalleled levels of efficiency, security, and scalability. By leveraging the power of AngularJS, NodeJS, GOLang, and MySQL, we have created a platform that is not only user-friendly and reliable but also future-proofed and ready to scale to meet the evolving needs of our users.
+The back-end of the EasyWay web application is designed using Node JS, a popular framework for building scalable and performant applications. The back-end design includes the following components:
 
-Our team of experienced developers has worked tirelessly to implement these technologies and ensure that our platform is robust, efficient, and user-friendly. We are proud of our achievement in creating a platform that represents the best of what modern technology has to offer and look forward to continuing to innovate and improve our services to meet the needs of our users.
+* RESTful API: The back-end provides a RESTful API for the front-end to communicate with the server.
+* Database Access: The back-end interacts with the MySQL database system to store and retrieve data.
+* Server: The server component of the back-end is implemented in GOLang, a high-performance programming language designed for building scalable and efficient applications.
 
-Overall, the technology stack used in the 'EasyWay' web application is a testament to our commitment to innovation, efficiency, and user satisfaction. We are excited to share our platform with the world and look forward to continuing to build and improve our services to meet the evolving needs of our users."
+### Deployment
+
+The EasyWay web application is deployed on a cloud platform named Amazon Web Services (AWS). The front-end and back-end components can be deployed separately to ensure scalability and reliability.
 
 ***
 
