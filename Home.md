@@ -154,7 +154,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.mp4">Click here to download mp4 File</a>
 <br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
 <br />5b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
-<br />5c. [View Project Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description.docx">Download Project Description as Word Document</a>
+<br />5c. [View Product Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Project Description as Word Document</a>
 <br />5d. [Watch Demo 3](https://youtu.be/9WADoxUMzdE) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Demo%203.mp4">Click here to download mp4 File</a>
 
 #### Sprint 6 
