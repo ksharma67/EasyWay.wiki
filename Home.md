@@ -27,7 +27,7 @@ Convenient appointment booking: The application facilitates easy calendar and ti
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/kshitijsharma.jpg" width="250"><br />Kshitij Sharma (<a href="mailto:ks81104n@pace.edu">ks81104n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/kshitijsharma.jpg" width="250"><br />Kshitij Sharma (<a href="mailto:kshitij.sharma@pace.edu">ks81104n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/adityakadarla.jpg" width="250"><br />Aditya Kadarla (<a href="mailto:ak42336n@pace.edu">ak42336n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/vidishavijaysawant.jpg" width="250"><br />Vidisha Vijay Sawant (<a href="mailto:vs10015n@pace.edu">vs10015n@pace.edu</a>)</td>
   </tr>
