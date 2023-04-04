@@ -169,23 +169,23 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 #### Sprint 7
 >March 08, 2023 - April 04, 2023
 
-7. [Watch Deliverable 7 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
-<br />7a. [View Deliverable 7 Presentation Slides as PDF]()
-<br />7b. <a id="raw-url" href="">Download Deliverable 7 Presentation Slides as PowerPoint</a>
-<br />7c. [Watch Demo 5]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+7. [Watch Deliverable 7 Presentation Video](https://youtu.be/ePh7ShsNVYE) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.mp4">Click here to download mp4 File</a> 
+<br />7a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pdf)
+<br />7b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
+<br />7c. [Watch Demo 5](https://youtu.be/QrIsH8I9cdo) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Demo%205.mp4">Click here to download mp4 File</a>
 
 ### Sprint Burndown Charts and Completed Tasks 
 
 1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
 2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
-3. [Sprint 7 Burndown Chart and Completed Tasks]()
+3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.png)
 
 
 ### Retrospectives
 
 1. [Sprint 5 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
 2. [Sprint 6 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Retrospective.pdf)
-3. [Sprint 7 Retrospective]()
+3. [Sprint 7 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Retrospective.pdf)
 
 ### Team Working Agreement 
 
