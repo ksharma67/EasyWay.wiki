@@ -123,7 +123,12 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ## EasyWay Final Application Artifacts
 
-### Final MVP Demo
+### Project Demo
+
+[Watch EasyWay Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+<br>[Watch Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+
+### MVP Demo
 
 [Watch EasyWay MVP Demo](https://www.youtube.com/watch?v=eHrM4fkDGFM) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/MVP%20-%20Demo.mp4">Click here to download mp4 File</a>
 <br>[Watch Integration Testing On MVP](https://www.youtube.com/watch?v=XKF_22ylDw8) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Integration%20Testing%20On%20MVP.mp4">Click here to download mp4 File</a> 
@@ -173,6 +178,15 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 <br />7a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pdf)
 <br />7b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
 <br />7c. [Watch Demo](https://youtu.be/QrIsH8I9cdo) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Demo%205.mp4">Click here to download mp4 File</a>
+
+#### Sprint 8
+>April 05, 2023 - May 02, 2023
+
+8. [Watch Deliverable 8 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+<br />8a. [View Deliverable 8 Presentation Slides as PDF]()
+<br />8b. <a id="raw-url" href="">Download Deliverable 8 Presentation Slides as PowerPoint</a>
+<br />8c. [Watch Project Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+
 
 ### Sprint Burndown Charts and Completed Tasks 
 
