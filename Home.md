@@ -46,7 +46,7 @@ Convenient appointment booking: The application facilitates easy calendar and ti
 
 The EasyWay web application is built using a client-server architecture, with the front-end implemented in Angular JS, the backend in Node JS, and the server in GOLang. The database system used is MySQL.
 
-### Front-end Design
+### Front-End Design
 
 ![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/App%20Screenshot.jpg)
 
@@ -59,7 +59,7 @@ The front-end of the EasyWay web application is designed using Angular JS, a pop
 * **Forms and Input Fields:** The forms and input fields are designed to be easy to use, with clear instructions and error messages.
 Interactive Elements: The interactive elements, such as buttons and links, are designed to provide a responsive and smooth user experience.
 
-### Back-end Design
+### Back-End Design
 
 The back-end of the EasyWay web application is designed using Node JS, a popular framework for building scalable and performant applications. The back-end design includes the following components:
 
