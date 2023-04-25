@@ -77,19 +77,17 @@ The back-end of the EasyWay web application is designed using Node JS, a popular
 
 ### Object Detection using Deep Learning
 
-One of the key features of the EasyWay web application is its ability to detect objects in images submitted by users. This is accomplished using a state-of-the-art deep learning algorithm for object detection.
+The EasyWay web application has the ability to detect objects in images submitted by users using a state-of-the-art deep learning algorithm for object detection.
 
 #### How Object Detection using Deep Learning Works
 
-Object detection using deep learning is typically accomplished using a convolutional neural network (CNN) that is trained on a large dataset of labeled images. During training, the network learns to identify features that are useful for object detection, such as edges, corners, and other distinctive patterns.
+Object detection using deep learning typically involves a convolutional neural network (CNN) trained on a large labeled dataset. During training, the network learns to identify object features such as edges and corners.
 
-Once the network is trained, it can be used to detect objects in new images by scanning the image and predicting bounding boxes and class probabilities for each object detected. This process can be made more efficient by using techniques such as anchor boxes, which are pre-defined boxes of various shapes and sizes that the algorithm uses to predict object locations.
+Once trained, the network can be used to detect objects in new images by predicting bounding boxes and class probabilities for each object. Anchor boxes can be used to increase efficiency by defining boxes of different sizes and shapes.
 
 #### Implementation in EasyWay
 
-In EasyWay, object detection using deep learning is used to detect objects in images submitted by users, such as images of damaged equipment or pests. The algorithm is implemented using a neural network framework that is optimized for GPU computing.
-
-The model used in EasyWay is trained on a custom dataset of images relevant to the utility services provided by the application, including images of equipment, pests, and other relevant objects. The model is fine-tuned using transfer learning on a large-scale dataset of common objects in natural scenes.
+EasyWay uses a neural network framework optimized for GPU computing to implement object detection using deep learning. The model is trained on a custom dataset of images relevant to the application's utility services and fine-tuned using transfer learning on a large-scale dataset of common objects.
 
 #### Benefits of Object Detection using Deep Learning
 
