@@ -85,9 +85,13 @@ Object detection using deep learning typically involves a convolutional neural n
 
 Once trained, the network can be used to detect objects in new images by predicting bounding boxes and class probabilities for each object. Anchor boxes can be used to increase efficiency by defining boxes of different sizes and shapes.
 
+![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Network%20Architecture.png)
+
 #### Implementation in EasyWay
 
 EasyWay uses a neural network framework optimized for GPU computing to implement object detection using deep learning. The model is trained on a custom dataset of images relevant to the application's utility services and fine-tuned using transfer learning on a large-scale dataset of common objects.
+
+![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Working%20of%20Architecture.png)
 
 #### Benefits of Object Detection using Deep Learning
 
