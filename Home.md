@@ -250,7 +250,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 5. [Watch Deliverable 5 Presentation Video](https://youtu.be/dU8Nq-v-Jpw) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.mp4">Click here to download mp4 File</a>
 <br />5a. [View Deliverable 5 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pdf)
 <br />5b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Deliverable%205.pptx">Download Deliverable 5 Presentation Slides as PowerPoint</a>
-<br />5c. [View Product Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.docx">Download Product Description as Word Document</a>
+<br />5c. [View Product Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Product%20Description/Product%20Description.docx">Download Product Description as Word Document</a>
 <br />5d. [Watch Demo](https://youtu.be/9WADoxUMzdE) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Demo%203.mp4">Click here to download mp4 File</a>
 
 #### Sprint 6 
@@ -268,7 +268,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 7. [Watch Deliverable 7 Presentation Video](https://youtu.be/ePh7ShsNVYE) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.mp4">Click here to download mp4 File</a> 
 <br />7a. [View Deliverable 7 Presentation Slides as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pdf)
 <br />7b. <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Deliverable%207.pptx">Download Deliverable 7 Presentation Slides as PowerPoint</a>
-<br />7c. [Watch Demo](https://youtu.be/QrIsH8I9cdo) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Demo%205.mp4">Click here to download mp4 File</a>
+<br />7c .  [View Project Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description/Project%20Description.docx">Download Project Description as Word Document</a>
+<br />7d. [Watch Demo](https://youtu.be/QrIsH8I9cdo) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Demo%205.mp4">Click here to download mp4 File</a>
 
 #### Sprint 8
 >April 05, 2023 - May 02, 2023
