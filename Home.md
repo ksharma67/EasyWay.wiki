@@ -4,7 +4,8 @@
 
 ## Project Description
 
-[View Project Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description.docx">Download Project Description as Word Document</a>
+[View Project Description as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description/Project%20Description.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Project%20Description/Project%20Description.docx">Download Project Description as Word Document</a>
+
 
 ### Project Overview
 
@@ -48,7 +49,7 @@ The EasyWay web application is built using a client-server architecture, with th
 
 ### Front-End Design
 
-![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/App%20Screenshot.jpg)
+![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/App%20Screenshot.jpg)
 
 The front-end of the EasyWay web application is designed using Angular JS, a popular framework for building single-page applications. The front-end design includes the following components:
 
@@ -66,9 +67,9 @@ The back-end of the EasyWay web application is designed using Node JS, a popular
 ![Go Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml/badge.svg) - [Back-End Continuous Integration](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml)
 
 <picture>
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server%20-%20Dark.png">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Go%20Server%20-%20Dark.png">
   <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
-<img alt="GOlang" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Go%20Server.png">
+<img alt="GOLang" src="(https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Go%20Server.png">
 </picture>
 
 * **RESTful API:** The back-end provides a RESTful API for the front-end to communicate with the server.
@@ -83,11 +84,11 @@ The EasyWay web application has the ability to detect objects in images submitte
 
 Object detection using deep learning typically involves a convolutional neural network (CNN) trained on a large labeled dataset. During training, the network learns to identify object features such as edges and corners.
 
-![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Working%20of%20Architecture.png)
+![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Working%20of%20Architecture.png)
 
 Once trained, the network can be used to detect objects in new images by predicting bounding boxes and class probabilities for each object. Anchor boxes can be used to increase efficiency by defining boxes of different sizes and shapes.
 
-![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Object%20Detection%20-%20Network%20Architecture.png)
+![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture.png)
 
 #### Implementation in EasyWay
 
@@ -109,8 +110,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 ![Deployment Status](https://api.netlify.com/api/v1/badges/57f211b7-3340-4374-a825-55fa2f4b2a82/deploy-status) - [Front-End Continuous Deployment](https://easywayapp.netlify.app/)
 
 <picture>
- <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram%20-%20Dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png">
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Conceptual%20Architecture%20Diagram%20-%20Dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Conceptual%20Architecture%20Diagram.png">
 <img alt="Deployment" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Architecture%20Diagram/Conceptual%20Architecture%20Diagram.png">
 </picture>
 
@@ -165,15 +166,15 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 #### Deployment Manual 
 
-[View Deployment Manual](https://github.com/ksharma67/EasyWay/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
+[View Deployment Manual](https://github.com/ksharma67/EasyWay/blob/main/README.md) | [View Deployment Manual as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/Deployment%20Manual.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Deployment%20Manual/Deployment%20Manual.docx">Download Deployment Manual as Word Document</a>
 
 #### API Documentation 
 
-[View API Documentation](https://github.com/ksharma67/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/API%20Documentation.docx">Download API Documentation as Word Document</a>
+[View API Documentation](https://github.com/ksharma67/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
 #### EasyWay Technical Paper 
 
-[View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/EasyWay%20Technical%20Paper.docx">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Technical%20Paper/EasyWay%20Technical%20Paper.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/Technical%20Paper/EasyWay%20Technical%20Paper.pdf">Download Technical Paper as Word Document</a>
 
 ***
 
@@ -227,10 +228,10 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Retrospectives
 
-1. [Sprint 1 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%201/Sprint1Retrospective.pdf)
-1. [Sprint 2 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%202/Sprint2Retrospective.pdf)
-1. [Sprint 3 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%203/Sprint3Retrospective.pdf)
-1. [Sprint 4 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%204/Sprint4Retrospective.pdf)
+1. [Sprint 1 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%201.pdf)
+1. [Sprint 2 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%202.pdf)
+1. [Sprint 3 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%203.pdf)
+1. [Sprint 4 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%204.pdf)
 
 ### Team Working Agreement
 
@@ -289,10 +290,10 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Retrospectives
 
-1. [Sprint 5 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Retrospective.pdf)
-2. [Sprint 6 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Retrospective.pdf)
-3. [Sprint 7 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Retrospective.pdf)
-4. [Sprint 8 Retrospective]()
+1. [Sprint 5 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%205.pdf)
+2. [Sprint 6 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%206.pdf)
+3. [Sprint 7 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%207.pdf)
+4. [Sprint 8 Retrospective](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Retrospective/Sprint%208.pdf)
 
 ### Team Working Agreement 
 
@@ -314,21 +315,21 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Product Personas
 
-[Persona 1 - Victor Carlos](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Persona%20-%20Victor%20Carlos.pdf)
+[Persona 1 - Victor Carlos](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Persona%20-%20Victor%20Carlos.pdf)
 <br/>
-[Persona 2 - Angela Mathew](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Angela%20Mathew.pdf)
+[Persona 2 - Angela Mathew](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Personas%20-%20Angela%20Mathew.pdf)
 <br/> 
-[Persona 3 - Prathna De](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Personas%20-%20Prathna%20De.pdf)
+[Persona 3 - Prathna De](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Product%20Personas/Personas%20-%20Prathna%20De.pdf)
 
 
 ### User Stories
 
-[View User Stories Spreadsheet as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria/User%20Stories%20-%20EasyWay.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria/User%20Stories%20-%20EasyWay.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Acceptance Criteria
 
-[View Acceptance Criteria as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria/Acceptance%20Criteria.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/User%20Stories%20and%20Acceptance%20Criteria/Acceptance%20Criteria.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Application Test Cases 
 
-[View Test Cases as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/User%20Stories%20-%20EasyWay.xlsx">Download Test Cases as Excel Workbook</a>
+[View Test Cases as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Test%20Cases/Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Additional%20Project%20Artifacts/Test%20Cases/Test%20Cases.xlsx">Download Test Cases as Excel Workbook</a>
