@@ -28,14 +28,14 @@ Convenient appointment booking: The application facilitates easy calendar and ti
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/kshitijsharma.jpg" width="250"><br />Kshitij Sharma (<a href="mailto:kshitij.sharma@pace.edu">kshitij.sharma@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/adityakadarla.jpg" width="250"><br />Aditya Kadarla (<a href="mailto:ak42336n@pace.edu">ak42336n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/vidishavijaysawant.jpg" width="250"><br />Vidisha Vijay Sawant (<a href="mailto:vs10015n@pace.edu">vs10015n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/kshitijsharma.jpg" width="250"><br /><strong>Kshitij Sharma</strong><br />Machine Learning Engineer & Software Developer<br />(<a href="mailto:kshitij.sharma@pace.edu">kshitij.sharma@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/adityakadarla.jpg" width="250"><br /><strong>Aditya Kadarla</strong><br />Scrum Master/ Project Manager<br />(<a href="mailto:ak42336n@pace.edu">ak42336n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/vidishavijaysawant.jpg" width="250"><br /><strong>Vidisha Vijay Sawant</strong><br />Software Developer & Cloud Engineer<br />(<a href="mailto:vs10015n@pace.edu">vs10015n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/feminamaheshbhaibaldha.jpg" width="350"><br />Femina Maheshbhai Baldha(<a href="mailto:fb59536n@pace.edu">fb59536n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/ShubhamPravinSawant.jpeg" width="270"><br />Shubham Pravin Sawant (<a href="mailto:ss97349n@pace.edu">ss97349n@pace.edu</a>)</td>
-<td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/ravikumardabbada.jpg" width="230" class="center"><br />Ravi Kumar Dabbada (<a href="mailto:rd83159n@pace.edu">rd83159n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/feminamaheshbhaibaldha.jpg" width="350"><br /><strong>Femina Maheshbhai Baldha</strong><br />Frontend Developer/ Designer<br />(<a href="mailto:fb59536n@pace.edu">fb59536n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/ShubhamPravinSawant.jpeg" width="270"><br /><strong>Shubham Pravin Sawant</strong><br />Machine Learning Engineer & Software Developer<br />(<a href="mailto:ss97349n@pace.edu">ss97349n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/ksharma67/EasyWay/blob/main/TeamPhotos/ravikumardabbada.jpg" width="230" class="center"><br /><strong>Ravi Kumar Dabbada</strong><br />Database Administrator<br />(<a href="mailto:rd83159n@pace.edu">rd83159n@pace.edu</a>)</td>
   </tr>
 </table>
 
