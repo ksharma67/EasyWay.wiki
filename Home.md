@@ -221,10 +221,11 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Sprint Burndown Charts and Completed Tasks 
 
-1. [Sprint 1 Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%201.png)
-2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%202.png)
-3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%203.png)
-4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%204.png)
+1. [Sprint 1 Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%201.png)
+)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%202.png)
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%203.png)
+4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%204.png)
 
 ### Retrospectives
 
