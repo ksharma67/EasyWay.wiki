@@ -80,6 +80,8 @@ The back-end of the EasyWay web application is designed using Node JS, a popular
 
 The EasyWay web application has the ability to detect objects in images submitted by users using a state-of-the-art deep learning algorithm for object detection.
 
+[![Algo](https://github.com/ksharma67/EasyWay/actions/workflows/algo.yml/badge.svg)](https://github.com/ksharma67/EasyWay/actions/workflows/algo.yml) - [Algo Continuous Integration](https://github.com/ksharma67/EasyWay/actions/workflows/algo.yml)
+
 #### How Object Detection using Deep Learning Works
 
 Object detection using deep learning typically involves a convolutional neural network (CNN) trained on a large labeled dataset. During training, the network learns to identify object features such as edges and corners.
