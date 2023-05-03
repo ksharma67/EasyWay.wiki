@@ -90,7 +90,11 @@ Object detection using deep learning typically involves a convolutional neural n
 
 Once trained, the network can be used to detect objects in new images by predicting bounding boxes and class probabilities for each object. Anchor boxes can be used to increase efficiency by defining boxes of different sizes and shapes.
 
-![](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture.png)
+<picture>
+ <source media="(prefers-color-scheme: dark)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture-%20Dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture.png">
+<img alt="ObjectDetectionNetworkArchitecture" src="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Wiki%20Images/Object%20Detection%20-%20Network%20Architecture.png">
+</picture>
 
 #### Implementation in EasyWay
 
