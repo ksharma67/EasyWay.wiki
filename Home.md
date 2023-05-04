@@ -177,7 +177,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 #### API Documentation 
 
-[View API Documentation](https://github.com/ksharma67/EasyWay/blob/main/API%20Documentation.md) | [View API Documentation as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
+[View API Documentation](https://documenter.getpostman.com/view/23815648/2s93eSZant) | [View API Documentation as PDF](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Application%20Artifacts/API%20Documentation/API%20Documentation.docx">Download API Documentation as Word Document</a>
 
 #### EasyWay Technical Paper 
 
