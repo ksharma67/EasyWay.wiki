@@ -161,8 +161,8 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 ### Project Demo
 
 [Watch EasyWay Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
-<br>[Watch Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
-<br>[Watch Smoke Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+<br>[Watch Cypress Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+<br>[Watch Cucumber Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
 
 ### MVP Demo
 
