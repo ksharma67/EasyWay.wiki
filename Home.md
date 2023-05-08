@@ -62,7 +62,7 @@ Interactive Elements: The interactive elements, such as buttons and links, are d
 
 ### Back-End Design
 
-The back-end of the EasyWay web application is designed using GoLang, a popular framework for building scalable and performant applications. The back-end design includes the following components:
+The back-end of the EasyWay web application is designed using GOLang, a popular framework for building scalable and performant applications. The back-end design includes the following components:
 
 ![Go Automated Testing](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml/badge.svg) - [Back-End Continuous Integration](https://github.com/ksharma67/EasyWay/actions/workflows/go.yml)
 
