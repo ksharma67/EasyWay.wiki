@@ -161,9 +161,10 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Project Demo
 
-[Watch EasyWay Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
-<br>[Watch Cypress Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
-<br>[Watch Cucumber Integration Testing On EasyWay]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
+[Watch EasyWay Demo](https://youtu.be/BmHpTb_L8KM) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%208/Demo%206.mp4">Click here to download mp4 File</a>
+<br>[Watch MVP Prototype Of EasyWay](https://youtu.be/ERXAA07NFjI) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%208/Figma.mp4">Click here to download mp4 File</a> 
+<br>[Watch Cypress Integration Testing On EasyWay](https://youtu.be/sKRWOhiUWJM) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%208/Cypress%20Testing.mp4">Click here to download mp4 File</a> 
+<br>[Watch Cucumber Integration Testing On EasyWay](https://youtu.be/sJsXD4uBXX4) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%208/Cucumber%20Testing.mp4">Click here to download mp4 File</a> 
 
 ### MVP Demo
 
@@ -286,7 +287,7 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 8. [Watch Deliverable 8 Presentation Video]() | <a id="raw-url" href="">Click here to download mp4 File</a> 
 <br />8a. [View Deliverable 8 Presentation Slides as PDF]()
 <br />8b. <a id="raw-url" href="">Download Deliverable 8 Presentation Slides as PowerPoint</a>
-<br />8c. [Watch Project Demo]() | <a id="raw-url" href="">Click here to download mp4 File</a>
+<br />8c. [Watch Project Demo](https://youtu.be/BmHpTb_L8KM) | <a id="raw-url" href="https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%208/Demo%206.mp4">Click here to download mp4 File</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks 
