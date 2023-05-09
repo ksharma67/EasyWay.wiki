@@ -230,11 +230,10 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Sprint Burndown Charts and Completed Tasks 
 
-1. [Sprint 1 Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%201.png)
-
-2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%202.png)
-3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%203.png)
-4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%204.png)
+1. [Sprint 1 Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%201.pdf)
+2. [Sprint 2 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%202.pdf)
+3. [Sprint 3 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%203.pdf)
+4. [Sprint 4 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%204.pdf)
 
 ### Retrospectives
 
@@ -292,10 +291,10 @@ The EasyWay web application is deployed on a cloud platform named Amazon Web Ser
 
 ### Sprint Burndown Charts and Completed Tasks 
 
-1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%205/Sprint5Burndown.png)
-2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%206/Sprint6Burndown.png)
-3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Sprint%207/Sprint7Burndown.png)
-4. [Sprint 8 Burndown Chart and Completed Tasks]()
+1. [Sprint 5 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%205.pdf)
+2. [Sprint 6 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%206.pdf)
+3. [Sprint 7 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%207.pdf)
+4. [Sprint 8 Burndown Chart and Completed Tasks](https://github.com/ksharma67/EasyWay/blob/main/ProjectDocs/Artifacts/Sprint%20Burndown%20Charts%20and%20Completed%20Tasks/Sprint%208.pdf)
 
 
 
